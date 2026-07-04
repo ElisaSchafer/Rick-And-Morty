@@ -1,9 +1,23 @@
+* {
+    border: 0; 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
 :root {
 
     --color-blue: #11B0C8;
-    --color-black: #0F0F0F;
+    --color-black: #000000;
     --color-grey: #1A1A1A;
     --color-white: #FFFFFF;
+
+    --font-size-h1: 40px;
+    --font-size-h2: 40px
+    --font-size-body: 20px;
+
+    --font-weight-body: 700;
+    --font-weight-body-2: 800;
 
     --font-family-primary: "Poppins", sans-serif;
 }
